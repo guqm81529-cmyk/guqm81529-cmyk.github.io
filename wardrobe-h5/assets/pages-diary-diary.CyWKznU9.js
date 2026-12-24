@@ -1,0 +1,1 @@
+import{a as s,o as r,i as o}from"./index-Bgbwa9Hq.js";import{b as t,r as a}from"./routes.BPPo0NyL.js";import"./history.BoEBQkCu.js";const e={__name:"index",setup:e=>(t(s=>a("diary",s)),(t,a)=>{const e=o;return r(),s(e)})};export{e as default};
