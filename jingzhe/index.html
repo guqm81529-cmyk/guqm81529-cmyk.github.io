@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>顾其美的作品集</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="inside.css">
+<style>:root{--paper:#ffffff;--ink:#151512;--cap:clamp(90px,13vh,144px);--edge:clamp(32px,4.2vw,96px);--hand:"Bradley Hand","Xingkai SC","STXingkai","Kaiti SC",cursive}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none}body{background:var(--paper);color:var(--ink);font:300 22px/1.55 var(--hand);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}button,a{font:inherit;background:none;color:inherit;cursor:pointer;text-decoration:none;border:0;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}:focus-visible{outline:1.5px dotted currentColor;outline-offset:6px}header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;height:var(--cap);padding:env(safe-area-inset-top) var(--edge) 0;user-select:none;-webkit-user-select:none;pointer-events:none}header>a,header nav{pointer-events:auto}#sign{line-height:1.2;letter-spacing:-.105em;font-size:clamp(36px,3.15vw,59px);display:inline-flex;align-items:center;transform:rotate(-7deg);margin-left:-.04em;white-space:nowrap;transition:transform .45s}#sign span{display:inline-block}#sign span:nth-child(1){transform:scaleY(1.1) rotate(3deg)}#sign span:nth-child(2){transform:translateY(.045em) scale(.93) rotate(-3deg)}#sign span:nth-child(3){transform:translateY(-.02em) scaleY(1.17) rotate(2deg)}#sign:hover{transform:rotate(-4deg) translateY(-2px)}header nav{display:flex;gap:clamp(26px,3.1vw,65px);font-size:clamp(23px,1.78vw,32px);align-items:center;margin-right:-.1em}header nav a{display:block;position:relative;min-height:44px;line-height:44px;white-space:nowrap;transition:transform .34s cubic-bezier(.24,1,.3,1)}header nav a:hover{transform:rotate(-3deg) translateY(-1.5px)}header nav svg{position:absolute;left:-13%;top:-5%;width:126%;height:110%;overflow:visible;pointer-events:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:1.03;stroke-dashoffset:1.03;transition:stroke-dashoffset .36s cubic-bezier(.2,.5,.4,1)}header nav a[aria-current] svg,header nav a:focus-visible svg{stroke-dashoffset:0}@media (hover:hover){header nav a:hover svg{stroke-dashoffset:0}}#piece{position:fixed;inset:0;isolation:isolate;touch-action:none;cursor:crosshair;user-select:none;outline:0;transition:opacity .42s,transform .76s cubic-bezier(.2,.67,.12,1),filter .45s}#piece:focus-visible{box-shadow:inset 0 0 0 2px #1834fe}#piece>canvas{position:absolute;inset:0;display:block;width:100%;height:100%}#piece.ready{cursor:none}#piece.ready:not(.active){cursor:auto}body:not([data-page=home]) #piece{transform:translateY(-9vh) scale(1.06);opacity:0;pointer-events:none;filter:blur(9px)}#inside{position:fixed;inset:var(--cap) 0 0;z-index:3;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;transition:opacity .48s .1s,transform .66s .07s cubic-bezier(.18,.78,.14,1),visibility 0s;outline:none}body[data-page=home] #inside{visibility:hidden;pointer-events:none;opacity:0;transform:translateY(5vh);transition:opacity .26s,transform .46s,visibility 0s .46s}::selection{color:#fff;background:#2b24fe}@media (max-width:700px){:root{--cap: calc(82px + env(safe-area-inset-top)) ;--edge:clamp(18px,5.5vw,32px)}#sign{font-size:clamp(27px,7.7vw,34px)}header nav{gap:clamp(15px,4.5vw,28px);font-size:clamp(19px,5vw,23px)}}@media (max-height:530px) and (orientation:landscape){:root{--cap:72px;--edge:4vw}header nav{font-size:20px}#sign{font-size:30px}}@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}}</style>
+<link rel="stylesheet" href="artist.css">
+<link rel="stylesheet" href="exhibits.css">
+<link rel="stylesheet" href="touch.css">
+<link rel="stylesheet" href="originals.css">
+<link rel="stylesheet" href="theatre.css">
+<link rel="stylesheet" href="flight.css">
+<link rel="stylesheet" href="voyage.css">
+<link rel="stylesheet" href="nocturne.css">
+<body data-page="home">
+<header>
+ <a id="sign" href="#home" aria-label="回到首页"><svg viewBox="0 0 101 70" aria-hidden="true"><path d="M49 41C34 15 -2 -10 5 14Q11 44 46 38Q3 42 23 61Q37 72 50 38C67 -4 116 -10 94 20Q74 42 51 37C98 36 77 87 52 39M49 48Q46 29 60 18M49 36Q48 22 39 18"/></svg></a>
+ <nav aria-label="导航"><a href="#about">关于我</a><span class="switcher"><a href="#works">作品</a><span id="seasons" role="group" aria-label="作品分类" inert></span></span><a href="#contact">联系</a></nav>
+</header>
+<div tabindex="0" id="piece" role="button" aria-label="轻点猎豹变色，长按散开，左右切换作品。">
+ <canvas id="starlight" aria-hidden="true"></canvas><img id="tree" alt="" draggable="false"><canvas id="cloud" aria-hidden="true"></canvas>
+</div>
+<a class="whisper" hidden></a>
+<main id="inside" tabindex="-1" inert></main>
+<script src="kneader.js"></script>
+<script src="crunch-audio.js"></script>
+<script src="biscuit.js"></script>
+<script src="terrain.js"></script>
+<script src="voyage.js"></script>
+<script src="plush.js"></script>
+<script src="chrome-toy.js"></script>
+<script src="jelly.js"></script>
+<script src="toy-soft.js"></script>
+<script src="originals.js"></script>
+<script src="touch.js"></script>
+<script src="exhibits.js"></script>
+<script src="theatre.js"></script>
+<script src="moth.js"></script>
+<script src="chapters.js"></script>
+<script src="media/optics.js"></script>
+<script src="bloom.js"></script>
+<script src="orbit.js"></script>
+<script src="iris.js"></script>
+<script src="forms.js"></script>
+<script src="pollen.js"></script>
+<script src="depth.js"></script>
+<script src="sky.js"></script>
+<script src="flight.js"></script>
+<script src="companion.js"></script>
+<script src="vertical.js"></script>
+<script src="orchids.js"></script>
+<script src="sculpt.js"></script>
+<script src="night.js"></script>
+</body>
+</html>
