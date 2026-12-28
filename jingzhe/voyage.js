@@ -1,5 +1,5 @@
 window.journey=function(ot){const D=[{name:"湖南",lon:111.71,lat:27.61,date:"出生",place:"我出生在湖南。"},{name:"辽宁",lon:121.614,lat:38.913,date:"2021.09",place:"辽宁",period:"2021.09 - 2025.06",work:["东北财经大学","经济学学士"]},{name:"北京",lon:116.405,lat:39.91,date:"2025.06",place:"北京",period:"2025.06 - 2025.08",work:["与爱为舞科技有限公司","AI 产品运营实习生"]},{name:"山东",lon:122.122,lat:37.51,date:"2025.09",place:"山东",period:"2025.09 - 2028.06",work:["山东大学","应用经济学硕士在读"]}],{sin:bt,cos:Et,min:$,max:F,abs:G,sqrt:wt,hypot:it,exp:kt,PI:xt}=Math,at=xt*2,b=(t,e=0,n=1)=>$(n,F(t,e)),K=matchMedia("(prefers-reduced-motion:reduce)"),At="Natural Earth. Mapzen. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.";ot.innerHTML=`<section class="voyage" aria-label="关于我">
-  <div class="v-note"><h2>顾其美</h2><p>爱刨根问底，也爱不按常理出牌。</p></div>
+  <div class="v-note"><h2>顾其美</h2><p>我对新事物有好奇心，也有把一件事做深的耐心。</p></div>
   <div class="v-vista" role="group" aria-label="湖南、辽宁、北京、山东">
     <div class="v-relief"><canvas role="img" aria-label="东部沿海地形" aria-description="${At}"></canvas></div>
     <div class="v-travel"><canvas aria-hidden="true"></canvas></div>
