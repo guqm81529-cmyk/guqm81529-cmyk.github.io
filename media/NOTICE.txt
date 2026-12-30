@@ -1,0 +1,72 @@
+/**
+* @vue/shared v3.4.21
+* (c) 2018-present Yuxi (Evan) You and Vue contributors
+* @license MIT
+**/
+/**
+* @dcloudio/uni-h5-vue v3.4.21
+* (c) 2018-present Yuxi (Evan) You and Vue contributors
+* @license MIT
+**/
+
+
+/**
+* @license React
+* react-jsx-runtime.production.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*/
+/**
+* @license React
+* react.production.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*/
+/**
+* @license React
+* scheduler.production.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*/
+/**
+* @license React
+* react-dom.production.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*/
+/**
+* @license React
+* react-dom-client.production.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*/
+
+Dry shell and kneading foley cut from the local 捏捏屋 sound banks.
+   touch: Freesound CC0 Anthousai 336618/336633, GreatNate98 355052,
+   rubberduck9999 680447 and the game's original folding foley.
+   crisp, fiber: pastry and brittle strawberry accents from the same game.
+   Only short, edge-faded one-shots. No music, external loads or autoplay.
+
+Physical land only. WGS84, 103–129°E, 23–44°N. No administrative polygons.
+ Natural Earth v5.1.1 (public domain), 1:10m land: https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/
+ Terrain Tiles, Mapzen via Registry of Open Data on AWS: https://registry.opendata.aws/terrain-tiles/
+ Attribution and original data licenses: https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+ Mapzen. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.
+ Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+ Global source data are U.S. public-domain works. Sources: https://github.com/tilezen/joerd/blob/master/docs/data-sources.md
+ Terrarium z6, x50–54/y23–27. Quantized by sqrt(metres × 10). Art visualization only.
